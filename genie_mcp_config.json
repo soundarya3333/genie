@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "genie": {
+      "command": "python",
+      "args": ["-m", "core.mcp_server"],
+      "env": {
+        "PYTHONPATH": "."
+      },
+      "description": "Genie - Multi-source data assistant. Upload CSV/Excel, index PDFs, and ask questions in natural language."
+    }
+  }
+}
